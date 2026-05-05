@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="/style.css">
+  <title>Verify OTP</title>
+</head>
+
+<body>
+
+<div class="container">
+
+  <h2> OTP Verification</h2>
+
+  <p>Your OTP: <b><%= otp %></b></p>
+
+  <form action="/verify" method="POST">
+    <input name="otp" placeholder="Enter OTP" required />
+    <button>Verify</button>
+  </form>
+
+</div>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>OTP Verification</h2>
+
+<p>Your OTP: <b><%= otp %></b></p>
+
+<form action="/verify" method="POST">
+  <input name="otp" placeholder="Enter OTP" required />
+  <button>Verify</button>
+</form>
+</body>
+</html> -->

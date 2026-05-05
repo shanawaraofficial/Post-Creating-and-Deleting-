@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="/style.css">
+  <title>Dashboard</title>
+</head>
+
+<body>
+
+<div class="container">
+
+  <h1>Welcome <%= user.username %></h1>
+
+  <p>Status: <b><%= user.isVerified ? "Verified " : "Not Verified " %></b></p>
+
+  <form action="/logout" method="GET">
+    <button>Logout</button>
+  </form>
+
+</div>
+
+</body>
+</html>
+
+
+
+
+
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Welcome <%= user.username %> 🎉</h1>
+
+<p>Account Verified: <%= user.isVerified %></p>
+</body>
+</html> -->
